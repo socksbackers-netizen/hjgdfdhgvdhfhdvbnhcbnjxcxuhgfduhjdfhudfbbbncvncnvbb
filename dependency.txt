@@ -1,0 +1,7 @@
+https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe
+
+pip install flask -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+pip install flask pyTelegramBotAPI requests -i http://pypi.douban.com/simple --trusted-host pypi.douban.com
+
+pip install --default-timeout=100 flask pyTelegramBotAPI requests
